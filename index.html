@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#121519">
 <link rel="canonical" href="https://metalex-soudure.be/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Metalex Soudure – Soudure &amp; Ferronnerie">
+<meta property="og:title" content="Metalex Soudure – Ferronnier et soudeur agréé à Saint-Nicolas (Liège)">
 <meta property="og:description" content="Garde-corps, portails, escaliers, tuyauterie industrielle. Travaux réalisés par le patron. Saint-Nicolas (Liège).">
 <meta property="og:image" content="https://metalex-soudure.be/images/soudeur.jpg">
 <meta property="og:locale" content="fr_BE">
@@ -44,62 +44,6 @@
   "sameAs": ["https://www.facebook.com/profile.php?id=61588205213844"]
 }
 </script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Travaillez-vous pour les particuliers ou pour les entreprises ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Pour les deux. Chez les particuliers : garde-corps, rampes, portails, escaliers, réparations. Pour les entreprises : tuyauterie industrielle en acier et en inox, plateformes, supports et maintenance. Alexandre est certifié VCA et dispose des passeports d'accès Prayon, ArcelorMittal et Aperam."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Comment obtenir un devis ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Envoyez quelques photos et des dimensions approximatives par WhatsApp, ou appelez le 0498 74 10 63. Si nécessaire, Alexandre passe prendre les mesures exactes, puis vous recevez un devis détaillé."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Où intervenez-vous ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "L'atelier se trouve à Saint-Nicolas (4420). Metalex intervient chez les particuliers et sur les sites industriels de la région liégeoise."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Quels métaux et quels procédés de soudure ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Acier, inox et autres métaux, en soudure TIG, MIG/MAG et à l'arc. Alexandre est agréé TIG toutes positions."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Est-ce que vous posez vous-même ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Oui. Chaque pièce est fabriquée à l'atelier puis posée chez vous par Alexandre, finitions comprises. Vous avez un seul interlocuteur du devis à la pose."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Pouvez-vous réparer ou modifier une pièce existante ?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Oui : réparations, renforts, modifications de portails, de rampes ou de structures métalliques. Envoyez une photo, c'est le plus rapide pour savoir ce qui est faisable."
-   }
-  }
- ]
-}
-</script>
 </head>
 <body>
 
@@ -131,16 +75,16 @@
 
 <header class="top">
   <div class="wrap top__in">
-    <a class="top__logo" href="#" aria-label="Metalex Soudure, retour en haut">
+    <a class="top__logo" href="index.html" aria-label="Metalex Soudure, accueil">
       <img src="images/logo-metalex-sm.png" srcset="images/logo-metalex-sm.png 450w, images/logo-metalex.png 900w" sizes="170px" alt="Metalex Soudure-Ferronnerie" width="450" height="107">
     </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="#services">Services</a>
-      <a href="#realisations">Réalisations</a>
-      <a href="#avant-apres">Avant / après</a>
-      <a href="#artisan">L'artisan</a>
-      <a href="#avis">Avis</a>
-      <a href="#contact">Contact</a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="index.html" aria-current="page">Accueil</a>
+      <a href="prestations.html">Prestations</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="index.html#artisan">L'artisan</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav__call" href="tel:+32498741063"><svg><use href="#i-phone"/></svg>0498 74 10 63</a>
     </nav>
     <a class="icon-btn" href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener" aria-label="Metalex Soudure sur Facebook">
       <svg><use href="#i-fb"/></svg>
@@ -148,6 +92,7 @@
     <a class="btn btn--red top__call" href="tel:+32498741063">
       <svg><use href="#i-phone"/></svg>0498 74 10 63
     </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -220,233 +165,80 @@
     </ul>
   </section>
 
-  <!-- Services -->
-  <section id="services" class="section">
+  <!-- Prestations (aperçu) -->
+  <section id="prestations" class="section">
     <div class="wrap">
-      <header class="head">
-        <h2>Ce que je fabrique</h2>
-        <p class="head__lead">Acier, inox et autres métaux. Chaque pièce est mesurée, soudée, finie et posée par la même personne.</p>
+      <header class="head head--row">
+        <div>
+          <h2>Mes prestations</h2>
+          <p class="head__lead">Acier, inox et autres métaux, pour les particuliers comme pour l'industrie.</p>
+        </div>
+        <a class="btn btn--line" href="prestations.html">Toutes les prestations<svg><use href="#i-arrow"/></svg></a>
       </header>
-      <ul class="services">
-        <li class="svc">
-          <button type="button" class="svc__media" data-goto="garde-corps" aria-label="Voir les réalisations : Garde-corps et rampes">
-            <img src="images/garde-corps-geometrique.jpg" alt="" loading="lazy" width="1125" height="1500">
-          </button>
-          <div class="svc__body">
-            <h3>Garde-corps &amp; rampes</h3>
-            <p>Balcons, trémies, terrasses, barres d'appui. Inox, verre ou acier, lignes droites ou motifs dessinés.</p>
-          </div>
-          <div class="svc__actions">
-            <button type="button" class="svc__link" data-goto="garde-corps">Voir les réalisations<svg><use href="#i-arrow"/></svg></button>
-            <a class="svc__price" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20voudrais%20un%20prix%20pour%20un%20garde-corps%20/%20une%20rampe%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Demander un prix</a>
-          </div>
-        </li>
-        <li class="svc">
-          <button type="button" class="svc__media" data-goto="portails" aria-label="Voir les réalisations : Portails et portes">
-            <img src="images/portail-barreaux.jpg" alt="" loading="lazy" width="1500" height="1125">
-          </button>
-          <div class="svc__body">
-            <h3>Portails &amp; portes</h3>
-            <p>Portails battants ou pleins, portillons, portes vitrées style atelier, portes de sécurité.</p>
-          </div>
-          <div class="svc__actions">
-            <button type="button" class="svc__link" data-goto="portails">Voir les réalisations<svg><use href="#i-arrow"/></svg></button>
-            <a class="svc__price" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20voudrais%20un%20prix%20pour%20un%20portail%20/%20une%20porte%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Demander un prix</a>
-          </div>
-        </li>
-        <li class="svc">
-          <button type="button" class="svc__media" data-goto="sur-mesure" aria-label="Voir les réalisations : Escaliers et sur mesure">
-            <img src="images/escalier-limon-central.jpg" alt="" loading="lazy" width="720" height="960">
-          </button>
-          <div class="svc__body">
-            <h3>Escaliers &amp; sur mesure</h3>
-            <p>Escaliers à limon central ou en tôle pliée, range-bûches, plaques inox, réparations.</p>
-          </div>
-          <div class="svc__actions">
-            <button type="button" class="svc__link" data-goto="sur-mesure">Voir les réalisations<svg><use href="#i-arrow"/></svg></button>
-            <a class="svc__price" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20voudrais%20un%20prix%20pour%20une%20cr%C3%A9ation%20sur%20mesure%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Demander un prix</a>
-          </div>
-        </li>
-        <li class="svc">
-          <button type="button" class="svc__media" data-goto="industrie" aria-label="Voir les réalisations : Tuyauterie industrielle">
-            <img src="images/tuyauterie-inox.jpg" alt="" loading="lazy" width="1125" height="1500">
-          </button>
-          <div class="svc__body">
-            <h3>Tuyauterie industrielle</h3>
-            <p>Lignes acier et inox à brides, plateformes, supports. TIG, MIG/MAG et arc, en atelier ou sur site.</p>
-          </div>
-          <div class="svc__actions">
-            <button type="button" class="svc__link" data-goto="industrie">Voir les réalisations<svg><use href="#i-arrow"/></svg></button>
-            <a class="svc__price" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20nous%20avons%20un%20besoin%20en%20tuyauterie%20/%20soudure%20industrielle%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Demander un prix</a>
-          </div>
-        </li>
-      </ul>
+      <div class="pcards">
+        <a class="pcard" href="prestations.html#acier">
+          <svg class="pcard__ico"><use href="#i-gate"/></svg>
+          <h3>Acier &amp; ferronnerie</h3>
+          <ul><li>Garde-corps et rampes</li><li>Portails, portillons et portes</li><li>Escaliers et créations sur mesure</li></ul>
+          <span class="pcard__more">Détails<svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="pcard" href="prestations.html#inox">
+          <svg class="pcard__ico"><use href="#i-rail"/></svg>
+          <h3>Inox</h3>
+          <ul><li>Garde-corps inox, verre ou tôle perforée</li><li>Barres d'appui de fenêtre</li><li>Plaques et pièces sur mesure</li></ul>
+          <span class="pcard__more">Détails<svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="pcard" href="prestations.html#industrie">
+          <svg class="pcard__ico"><use href="#i-pipe"/></svg>
+          <h3>Industrie</h3>
+          <ul><li>Tuyauterie acier et inox à brides</li><li>Plateformes, supports, structures</li><li>Interventions sur site, VCA</li></ul>
+          <span class="pcard__more">Détails<svg><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="pcard" href="prestations.html#reparations">
+          <svg class="pcard__ico"><use href="#i-spark"/></svg>
+          <h3>Réparations</h3>
+          <ul><li>Portails, rampes et grilles abîmés</li><li>Renforts et modifications</li><li>Soudure en tous genres</li></ul>
+          <span class="pcard__more">Détails<svg><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <!-- Réalisations -->
+  <!-- Réalisations (aperçu) -->
   <section id="realisations" class="section section--steel">
     <div class="wrap">
-      <header class="head">
-        <h2>Réalisations</h2>
-        <p class="head__lead">Des chantiers récents, photographiés sur place. Choisissez une catégorie, faites défiler, touchez une photo pour l'agrandir.</p>
-      </header>
-
-      <div class="gal-bar">
-      <div class="filters" role="toolbar" aria-label="Catégories de réalisations">
-        <button type="button" class="chip is-on" data-filter="tout" aria-pressed="true">Tout <span></span></button>
-        <button type="button" class="chip" data-filter="garde-corps" aria-pressed="false">Garde-corps &amp; rampes <span></span></button>
-        <button type="button" class="chip" data-filter="portails" aria-pressed="false">Portails &amp; portes <span></span></button>
-        <button type="button" class="chip" data-filter="sur-mesure" aria-pressed="false">Escaliers &amp; sur mesure <span></span></button>
-        <button type="button" class="chip" data-filter="industrie" aria-pressed="false">Industrie &amp; inox <span></span></button>
-      </div>
-      <div class="car-nav">
-        <button type="button" class="car-btn" id="car-prev" aria-label="Photos précédentes" aria-controls="grid"><svg><use href="#i-left"/></svg></button>
-        <button type="button" class="car-btn" id="car-next" aria-label="Photos suivantes" aria-controls="grid"><svg><use href="#i-right"/></svg></button>
-      </div>
-      </div>
-
-      <!-- Ajouter une réalisation : copier un <figure>, changer l'image, data-cat (garde-corps, portails, sur-mesure, industrie), alt et légende. -->
-      <div class="carousel" id="grid" tabindex="0" aria-label="Réalisations, faire défiler horizontalement">
-        <figure class="tile" data-cat="sur-mesure">
-          <img src="images/escalier-limon-central.jpg" alt="Escalier droit en acier noir à limon central et marches en tôle pliée" loading="lazy" width="720" height="960">
-          <figcaption>Escalier à limon central</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/balcon-inox-nuit.jpg" alt="Balcon de nuit avec garde-corps en inox, main courante tubulaire et panneaux en tôle perforée" loading="lazy" width="1050" height="1400">
-          <figcaption>Balcon en inox et tôle perforée</figcaption>
-        </figure>
-        <figure class="tile tile--video" data-cat="garde-corps" data-video="videos/balcon-inox.mp4">
-          <video src="videos/balcon-inox.mp4" poster="images/balcon-inox-video.jpg" muted loop playsinline preload="none" aria-label="Vidéo du balcon en inox, vu de près"></video>
-          <span class="tile__play" aria-hidden="true"><svg><use href="#i-play"/></svg>Vidéo</span>
-          <figcaption>Le balcon inox, en vidéo</figcaption>
-        </figure>
-        <figure class="tile tile--wide" data-cat="portails">
-          <img src="images/portail-barreaux.jpg" alt="Portail deux battants en acier noir à barreaux droits devant une allée" loading="lazy" width="1500" height="1125">
-          <figcaption>Portail deux battants à barreaux</figcaption>
-        </figure>
-        <figure class="tile" data-cat="industrie">
-          <img src="images/tuyauterie-inox.jpg" alt="Lignes de tuyauterie inox à brides soudées, posées devant la camionnette Metalex" loading="lazy" width="1125" height="1500">
-          <figcaption>Tuyauterie inox à brides</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/garde-corps-geometrique.jpg" alt="Garde-corps de trémie d'escalier en acier noir avec un motif de barres géométriques" loading="lazy" width="1125" height="1500">
-          <figcaption>Garde-corps de trémie, motif géométrique</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/rampe-escalier-geometrique.jpg" alt="Rampe d'escalier extérieur grise au motif géométrique, dont l'ombre se dessine sur les marches" loading="lazy" width="787" height="1400">
-          <figcaption>Rampe d'escalier extérieur</figcaption>
-        </figure>
-        <figure class="tile" data-cat="sur-mesure">
-          <img src="images/range-buches-acier.jpg" alt="Range-bûches vertical en acier brun, du sol au plafond, rempli de bois de chauffage" loading="lazy" width="1050" height="1400">
-          <figcaption>Range-bûches en acier</figcaption>
-        </figure>
-        <figure class="tile" data-cat="industrie">
-          <img src="images/plateformes-inox.jpg" alt="Rangée de plateformes en inox avec tôles perforées antidérapantes le long d'une ligne de production" loading="lazy" width="720" height="960">
-          <figcaption>Plateformes en inox perforé</figcaption>
-        </figure>
-        <figure class="tile tile--wide" data-cat="portails">
-          <img src="images/portail-acier-bois.jpg" alt="Portail et portillon à cadre acier noir remplis de lames de bois rouge" loading="lazy" width="960" height="720">
-          <figcaption>Portail acier et bois</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/garde-corps-jardin.jpg" alt="Long garde-corps de terrasse gris au motif géométrique, le long d'un jardin" loading="lazy" width="787" height="1400">
-          <figcaption>Garde-corps de terrasse</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/barre-appui-inox-facade.jpg" alt="Barre d'appui à trois tubes en inox brossé posée dans l'encadrement en pierre bleue d'une fenêtre" loading="lazy" width="1050" height="1400">
-          <figcaption>Barre d'appui inox, côté rue</figcaption>
-        </figure>
-        <figure class="tile" data-cat="portails">
-          <img src="images/porte-securite-atelier.jpg" alt="Porte grillagée de sécurité en acier posée à l'entrée d'un atelier" loading="lazy" width="540" height="720">
-          <figcaption>Porte grillagée d'atelier</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/balcon-inox-vue.jpg" alt="Le même balcon inox au crépuscule, avec vue sur la vallée éclairée" loading="lazy" width="1050" height="1400">
-          <figcaption>Balcon inox, côté vallée</figcaption>
-        </figure>
-        <figure class="tile" data-cat="sur-mesure">
-          <img src="images/plaque-inox.jpg" alt="Plaque professionnelle en inox brossé fixée sur entretoises à côté d'une porte" loading="lazy" width="787" height="1400">
-          <figcaption>Plaque professionnelle en inox</figcaption>
-        </figure>
-        <figure class="tile" data-cat="garde-corps">
-          <img src="images/barre-appui-inox-interieur.jpg" alt="Barre d'appui en inox vue de l'intérieur, fenêtre ouverte sur un jardin" loading="lazy" width="1050" height="1400">
-          <figcaption>Barre d'appui inox, côté intérieur</figcaption>
-        </figure>
-      </div>
-
-      <div class="car-progress" aria-hidden="true"><span id="car-bar"></span></div>
-
-      <aside class="cta-strip" aria-label="Demander un devis">
-        <div class="cta-strip__text">
-          <p class="cta-strip__title">Un projet comme ceux-ci&nbsp;?</p>
-          <p>Envoyez une photo de l'endroit, Alexandre vous répond personnellement avec une première idée de prix.</p>
+      <header class="head head--row">
+        <div>
+          <h2>Réalisations récentes</h2>
+          <p class="head__lead">Quelques chantiers photographiés sur place. Le portfolio complet compte 16 réalisations, une vidéo et des avant / après.</p>
         </div>
-        <div class="cta-strip__actions">
-          <a class="btn btn--wa btn--lg" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20j%27ai%20vu%20vos%20r%C3%A9alisations%20et%20je%20souhaite%20un%20devis%20pour%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Envoyer une photo</a>
-          <a class="btn btn--red btn--lg" href="tel:+32498741063"><svg><use href="#i-phone"/></svg>0498 74 10 63</a>
-        </div>
-      </aside>
-      <p class="grid__more">D'autres chantiers sont publiés chaque semaine sur
-        <a href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener">la page Facebook</a>.</p>
-    </div>
-  </section>
-
-  <!-- Visionneuse -->
-  <dialog class="viewer" id="viewer" aria-label="Réalisation agrandie">
-    <div class="viewer__stage" id="viewer-stage"></div>
-    <div class="viewer__bar">
-      <p class="viewer__cap" id="viewer-cap"></p>
-      <span class="viewer__count" id="viewer-count"></span>
-      <a class="btn btn--wa viewer__wa" id="viewer-wa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Je veux la même chose</a>
-    </div>
-    <button class="viewer__btn viewer__btn--prev" type="button" data-step="-1" aria-label="Photo précédente"><svg><use href="#i-left"/></svg></button>
-    <button class="viewer__btn viewer__btn--next" type="button" data-step="1" aria-label="Photo suivante"><svg><use href="#i-right"/></svg></button>
-    <button class="viewer__btn viewer__btn--close" type="button" aria-label="Fermer"><svg><use href="#i-close"/></svg></button>
-  </dialog>
-
-  <!-- Avant / après -->
-  <section id="avant-apres" class="section">
-    <div class="wrap ba-wrap">
-      <header class="head ba-head">
-        <h2>Avant / après</h2>
-        <p class="head__lead">Même endroit, avant et après le passage de Metalex. Faites glisser le curseur.</p>
+        <a class="btn btn--line" href="realisations.html">Voir le portfolio<svg><use href="#i-arrow"/></svg></a>
       </header>
-
-      <div class="ba" id="ba" style="--pos:50%">
-        <img id="ba-after" src="images/avant-apres/garde-corps-verre-apres.jpg" alt="Après : Garde-corps en inox et verre dépoli posé sur le muret" loading="lazy" width="960" height="960">
-        <img class="ba__before" id="ba-before" src="images/avant-apres/garde-corps-verre-avant.jpg" alt="Avant : Le muret de la terrasse, sans protection" loading="lazy" width="960" height="960">
-        <span class="ba__tag ba__tag--before">Avant</span>
-        <span class="ba__tag ba__tag--after">Après</span>
-        <span class="ba__handle" aria-hidden="true"><svg><use href="#i-left"/></svg><svg><use href="#i-right"/></svg></span>
-        <input class="ba__range" id="ba-range" type="range" min="0" max="100" value="50" aria-label="Comparer avant et après">
-      </div>
-
-      <div class="ba-side">
-        <ul class="ba-picks" aria-label="Choisir une transformation">
-          <li><button type="button" class="ba-pick is-on" aria-pressed="true"
-            data-before="images/avant-apres/garde-corps-verre-avant.jpg" data-before-alt="Avant : Le muret de la terrasse, sans protection" data-after="images/avant-apres/garde-corps-verre-apres.jpg" data-after-alt="Après : Garde-corps en inox et verre dépoli posé sur le muret" data-text="Un simple muret devient une terrasse protégée : poteaux en inox et panneaux de verre dépoli, avec l'intimité en plus.">
-            <img src="images/avant-apres/garde-corps-verre-apres.jpg" alt="" loading="lazy" width="96" height="96">
-            <span>Garde-corps verre et inox</span>
-          </button></li>
-          <li><button type="button" class="ba-pick" aria-pressed="false"
-            data-before="images/avant-apres/porte-garage-avant.jpg" data-before-alt="Avant : L'abri de jardin ouvert, sans porte" data-after="images/avant-apres/porte-garage-apres.jpg" data-after-alt="Après : Double porte en acier noir vitrée posée sur l'abri" data-text="Un abri ouvert sur l'allée, fermé par une double porte en acier vitrée, style atelier, faite sur mesure.">
-            <img src="images/avant-apres/porte-garage-apres.jpg" alt="" loading="lazy" width="96" height="96">
-            <span>Double porte acier vitrée</span>
-          </button></li>
-          <li><button type="button" class="ba-pick" aria-pressed="false"
-            data-before="images/avant-apres/escalier-avant.jpg" data-before-alt="Avant : La trémie vide avec une échelle" data-after="images/avant-apres/escalier-apres.jpg" data-after-alt="Après : L'escalier en tôle pliée noire posé dans la trémie" data-text="Une trémie vide avec une échelle, puis un escalier en tôle pliée, posé et fini.">
-            <img src="images/avant-apres/escalier-apres.jpg" alt="" loading="lazy" width="96" height="96">
-            <span>Escalier en tôle pliée</span>
-          </button></li>
-          <li><button type="button" class="ba-pick" aria-pressed="false"
-            data-before="images/avant-apres/portail-plein-avant.jpg" data-before-alt="Avant : L'allée latérale ouverte, sans portail" data-after="images/avant-apres/portail-plein-apres.jpg" data-after-alt="Après : Le portail plein en acier noir posé dans l'allée" data-text="Une allée ouverte sur la rue, fermée par un portail plein en acier fabriqué à l'atelier puis peint.">
-            <img src="images/avant-apres/portail-plein-apres.jpg" alt="" loading="lazy" width="96" height="96">
-            <span>Portail plein en acier</span>
-          </button></li>
-        </ul>
-        <p class="ba-text" id="ba-text" aria-live="polite">Un simple muret devient une terrasse protégée : poteaux en inox et panneaux de verre dépoli, avec l'intimité en plus.</p>
-        <a class="btn btn--wa btn--lg" id="ba-wa" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20j%27ai%20vu%20votre%20%C2%AB%20Garde-corps%20verre%20et%20inox%20%C2%BB%20%28avant%20/%20apr%C3%A8s%29%20et%20je%20voudrais%20un%20devis%20pour%20un%20projet%20similaire%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Je veux la même chose</a>
+      <div class="pf-grid">
+        <a class="pf" href="realisations.html#sur-mesure">
+          <img src="images/escalier-limon-central.jpg" alt="Escalier droit en acier noir à limon central et marches en tôle pliée" loading="lazy">
+          <span>Escalier à limon central</span>
+        </a>
+        <a class="pf" href="realisations.html#garde-corps">
+          <img src="images/balcon-inox-nuit.jpg" alt="Balcon de nuit avec garde-corps en inox, main courante tubulaire et panneaux en tôle perforée" loading="lazy">
+          <span>Balcon en inox et tôle perforée</span>
+        </a>
+        <a class="pf" href="realisations.html#portails">
+          <img src="images/portail-barreaux.jpg" alt="Portail deux battants en acier noir à barreaux droits devant une allée" loading="lazy">
+          <span>Portail deux battants à barreaux</span>
+        </a>
+        <a class="pf" href="realisations.html#garde-corps">
+          <img src="images/garde-corps-geometrique.jpg" alt="Garde-corps de trémie d'escalier en acier noir avec un motif de barres géométriques" loading="lazy">
+          <span>Garde-corps de trémie, motif géométrique</span>
+        </a>
+        <a class="pf" href="realisations.html#industrie">
+          <img src="images/tuyauterie-inox.jpg" alt="Lignes de tuyauterie inox à brides soudées, posées devant la camionnette Metalex" loading="lazy">
+          <span>Tuyauterie inox à brides</span>
+        </a>
+        <a class="pf" href="realisations.html#garde-corps">
+          <img src="images/rampe-escalier-geometrique.jpg" alt="Rampe d'escalier extérieur grise au motif géométrique, dont l'ombre se dessine sur les marches" loading="lazy">
+          <span>Rampe d'escalier extérieur</span>
+        </a>
       </div>
     </div>
   </section>
@@ -532,140 +324,41 @@
     </div>
   </section>
 
-  <!-- Questions fréquentes -->
-  <section id="faq" class="section">
-    <div class="wrap faq">
-      <header class="head">
-        <h2>Questions fréquentes</h2>
-        <p class="head__lead">Une autre question&nbsp;? Le plus simple est de demander directement à Alexandre.</p>
-        <div class="faq__cta">
-          <a class="btn btn--red" href="tel:+32498741063"><svg><use href="#i-phone"/></svg>Appeler</a>
-          <a class="btn btn--wa" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20j%27ai%20une%20question%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Poser ma question</a>
-        </div>
-      </header>
-      <div class="faq__list">
-        <details class="qa" open>
-          <summary>Travaillez-vous pour les particuliers ou pour les entreprises ?<svg><use href="#i-right"/></svg></summary>
-          <p>Pour les deux. Chez les particuliers : garde-corps, rampes, portails, escaliers, réparations. Pour les entreprises : tuyauterie industrielle en acier et en inox, plateformes, supports et maintenance. Alexandre est certifié VCA et dispose des passeports d'accès Prayon, ArcelorMittal et Aperam.</p>
-        </details>
-        <details class="qa">
-          <summary>Comment obtenir un devis ?<svg><use href="#i-right"/></svg></summary>
-          <p>Envoyez quelques photos et des dimensions approximatives par WhatsApp, ou appelez le <a href="tel:+32498741063">0498 74 10 63</a>. Si nécessaire, Alexandre passe prendre les mesures exactes, puis vous recevez un devis détaillé.</p>
-        </details>
-        <details class="qa">
-          <summary>Où intervenez-vous ?<svg><use href="#i-right"/></svg></summary>
-          <p>L'atelier se trouve à Saint-Nicolas (4420). Metalex intervient chez les particuliers et sur les sites industriels de la région liégeoise.</p>
-        </details>
-        <details class="qa">
-          <summary>Quels métaux et quels procédés de soudure ?<svg><use href="#i-right"/></svg></summary>
-          <p>Acier, inox et autres métaux, en soudure TIG, MIG/MAG et à l'arc. Alexandre est agréé TIG toutes positions.</p>
-        </details>
-        <details class="qa">
-          <summary>Est-ce que vous posez vous-même ?<svg><use href="#i-right"/></svg></summary>
-          <p>Oui. Chaque pièce est fabriquée à l'atelier puis posée chez vous par Alexandre, finitions comprises. Vous avez un seul interlocuteur du devis à la pose.</p>
-        </details>
-        <details class="qa">
-          <summary>Pouvez-vous réparer ou modifier une pièce existante ?<svg><use href="#i-right"/></svg></summary>
-          <p>Oui : réparations, renforts, modifications de portails, de rampes ou de structures métalliques. Envoyez une photo, c'est le plus rapide pour savoir ce qui est faisable.</p>
-        </details>
+  <!-- Appel final -->
+  <section class="cta-band">
+    <div class="wrap cta-band__in">
+      <div>
+        <h2>Un projet en tête&nbsp;?</h2>
+        <p>Envoyez une photo de l'endroit et quelques mesures. Alexandre vous répond personnellement.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--red btn--xl" href="tel:+32498741063"><svg><use href="#i-phone"/></svg><span>Appeler Alexandre<small>0498 74 10 63</small></span></a>
+        <a class="btn btn--wa btn--lg" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Envoyer une photo</a>
       </div>
     </div>
   </section>
 
-  <!-- Actualités Facebook -->
-  <section id="actualites" class="section section--steel">
-    <div class="wrap news">
-      <div class="news__intro">
-        <h2>Les derniers chantiers</h2>
-        <p class="head__lead">Metalex publie ses chantiers en cours et terminés sur Facebook. Suivez la page pour les voir passer dans votre fil.</p>
-        <div class="news__actions">
-          <a class="btn btn--fb btn--lg" href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg>Suivre sur Facebook</a>
-          <a class="btn btn--line btn--lg" href="https://m.me/61588205213844" target="_blank" rel="noopener"><svg><use href="#i-chat"/></svg>Envoyer un message</a>
-        </div>
-      </div>
-
-      <div class="feed" id="feed">
-        <div class="feed__gate" id="feed-gate">
-          <svg class="feed__mark"><use href="#i-fb"/></svg>
-          <p class="feed__title">Fil d'actualité Metalex Soudure</p>
-          <p class="feed__note">Ce fil est fourni par Facebook. En l'affichant, vous acceptez que Facebook dépose ses cookies sur cet appareil. <a href="mentions-legales.html#confidentialite">En savoir plus</a></p>
-          <button type="button" class="btn btn--red" id="feed-load">Afficher les publications</button>
-          <label class="feed__remember"><input type="checkbox" id="feed-remember" checked> Toujours afficher sur cet appareil</label>
-        </div>
-        <a class="feed__fallback" href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener">Le fil ne s'affiche pas&nbsp;? Ouvrir la page sur Facebook<svg><use href="#i-arrow"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="section contact">
-    <div class="wrap contact__in">
-      <div class="contact__info">
-        <h2>Parlons de votre projet</h2>
-        <p class="head__lead">Le plus rapide&nbsp;: appeler, ou envoyer quelques photos de ce qu'il faut faire. Devis gratuit, réponse personnelle.</p>
-
-        <a class="phone" href="tel:+32498741063">0498 74 10 63</a>
-        <a class="btn btn--wa btn--lg contact__wa" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Écrire sur WhatsApp</a>
-
-        <ul class="facts">
-          <li><svg><use href="#i-wa"/></svg><a href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20" target="_blank" rel="noopener">WhatsApp : +32 498 74 10 63</a></li>
-          <li><svg><use href="#i-mail"/></svg><a href="mailto:metalex@outlook.be">metalex@outlook.be</a></li>
-          <li><svg><use href="#i-pin"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+de+l%27H%C3%B4tel+communal+84%2C+4420+Saint-Nicolas%2C+Belgique" target="_blank" rel="noopener">Rue de l'Hôtel communal 84, 4420 Saint-Nicolas</a></li>
-          <li><svg><use href="#i-clock"/></svg><span>Joignable 7 jours sur 7</span></li>
-          <li><svg><use href="#i-fb"/></svg><a href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener">Metalex Soudure sur Facebook</a></li>
-        </ul>
-      </div>
-
-      <form class="form" id="devis" novalidate>
-        <h3>Demande de devis</h3>
-        <div class="form__row">
-          <div class="field">
-            <label for="f-nom">Nom</label>
-            <input id="f-nom" name="nom" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="f-tel">Téléphone</label>
-            <input id="f-tel" name="tel" type="tel" autocomplete="tel" required>
-          </div>
-        </div>
-        <div class="form__row">
-          <div class="field">
-            <label for="f-type">Type de travaux</label>
-            <select id="f-type" name="type">
-              <option>Garde-corps / rampe</option>
-              <option>Portail / porte</option>
-              <option>Escalier</option>
-              <option>Tuyauterie industrielle</option>
-              <option>Réparation / modification</option>
-              <option>Autre création</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="f-commune">Commune du chantier</label>
-            <input id="f-commune" name="commune" autocomplete="address-level2">
-          </div>
-        </div>
-        <div class="field">
-          <label for="f-msg">Votre projet</label>
-          <textarea id="f-msg" name="message" rows="4" placeholder="Dimensions, matériau souhaité, délai…" required></textarea>
-        </div>
-        <p class="form__err" id="f-err" role="alert" hidden>Il manque votre nom, votre téléphone ou la description du projet.</p>
-        <div class="form__send">
-          <button class="btn btn--wa btn--lg" type="submit" value="wa"><svg><use href="#i-wa"/></svg>Envoyer par WhatsApp</button>
-          <button class="btn btn--line btn--lg" type="submit" value="mail"><svg><use href="#i-mail"/></svg>Envoyer par e-mail</button>
-        </div>
-        <p class="form__note">WhatsApp ou votre messagerie s'ouvre avec la demande déjà rédigée. Ajoutez-y vos photos avant d'envoyer.</p>
-      </form>
-    </div>
-  </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot__in">
-    <img class="foot__logo" src="images/logo-metalex-sm.png" alt="Metalex Soudure-Ferronnerie" width="450" height="107" loading="lazy">
-    <p>Soudure · Ferronnerie · Tuyauterie industrielle<br>Saint-Nicolas, province de Liège</p>
-    <p>TVA BE 1033.186.293<br>© <span id="year">2026</span> Metalex Soudure · <a href="mentions-legales.html">Mentions légales &amp; confidentialité</a></p>
-    <a class="btn btn--fb" href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg>Suivre la page</a>
+    <div class="foot__brand">
+      <img class="foot__logo" src="images/logo-metalex-sm.png" alt="Metalex Soudure-Ferronnerie" width="450" height="107" loading="lazy">
+      <p>Soudure · Ferronnerie · Tuyauterie industrielle<br>Rue de l'Hôtel communal 84, 4420 Saint-Nicolas</p>
+    </div>
+    <nav class="foot__nav" aria-label="Plan du site">
+      <a href="index.html">Accueil</a>
+      <a href="prestations.html">Prestations</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="contact.html">Contact</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+    </nav>
+    <div class="foot__contact">
+      <a href="tel:+32498741063">0498 74 10 63</a>
+      <a href="mailto:metalex@outlook.be">metalex@outlook.be</a>
+      <a href="https://www.facebook.com/profile.php?id=61588205213844" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <p class="foot__legal">TVA BE 1033.186.293 · © <span id="year">2026</span> Metalex Soudure</p>
   </div>
 </footer>
 
@@ -674,222 +367,6 @@
   <a class="callbar__wa" href="https://wa.me/32498741063?text=Bonjour%20Metalex%2C%20je%20souhaite%20un%20devis%20pour%20%3A%20" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
 </nav>
 
-<script>
-(function () {
-  var FB_PAGE = 'https://www.facebook.com/profile.php?id=61588205213844';
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  function store(key, val) {
-    try { if (val === undefined) return localStorage.getItem(key); localStorage.setItem(key, val); } catch (e) { return null; }
-  }
-
-  /* ---------- Filtres de la galerie ---------- */
-  var tiles = Array.prototype.slice.call(document.querySelectorAll('.tile'));
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-
-  chips.forEach(function (chip) {
-    var f = chip.dataset.filter;
-    chip.querySelector('span').textContent = f === 'tout' ? tiles.length : tiles.filter(function (t) { return t.dataset.cat === f; }).length;
-    chip.addEventListener('click', function () { applyFilter(f); });
-  });
-
-  function applyFilter(f) {
-    chips.forEach(function (c) {
-      var on = c.dataset.filter === f;
-      c.classList.toggle('is-on', on);
-      c.setAttribute('aria-pressed', on);
-    });
-    tiles.forEach(function (t) {
-      var show = f === 'tout' || t.dataset.cat === f;
-      t.hidden = !show;
-      if (show) { t.classList.remove('is-in'); void t.offsetWidth; t.classList.add('is-in'); }
-    });
-    carousel.scrollLeft = 0;
-    updateCarousel();
-  }
-
-  /* ---------- Carrousel ---------- */
-  var carousel = document.getElementById('grid');
-  var carPrev = document.getElementById('car-prev');
-  var carNext = document.getElementById('car-next');
-  var carBar = document.getElementById('car-bar');
-  function updateCarousel() {
-    var max = carousel.scrollWidth - carousel.clientWidth;
-    var x = carousel.scrollLeft;
-    carPrev.disabled = x <= 4;
-    carNext.disabled = x >= max - 4;
-    var visibleShare = max > 0 ? carousel.clientWidth / carousel.scrollWidth : 1;
-    carBar.style.width = Math.max(visibleShare * 100, 8) + '%';
-    carBar.style.transform = 'translateX(' + (max > 0 ? (x / max) * (100 / Math.max(visibleShare, .08) - 100) : 0) + '%)';
-  }
-  function step(dir) {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    carousel.scrollBy({ left: dir * carousel.clientWidth * 0.85, behavior: reduce ? 'auto' : 'smooth' });
-  }
-  carPrev.addEventListener('click', function () { step(-1); });
-  carNext.addEventListener('click', function () { step(1); });
-  carousel.addEventListener('scroll', updateCarousel, { passive: true });
-  window.addEventListener('resize', updateCarousel);
-  carousel.addEventListener('keydown', function (e) {
-    if (e.target !== carousel) return;
-    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
-  });
-  updateCarousel();
-
-  document.querySelectorAll('[data-goto]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      applyFilter(b.dataset.goto);
-      document.getElementById('realisations').scrollIntoView();
-    });
-  });
-
-  /* ---------- Vidéo : lecture quand visible ---------- */
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var vid = document.querySelector('.tile--video video');
-  if (vid && 'IntersectionObserver' in window && !reduce) {
-    new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { vid.preload = 'auto'; vid.play().catch(function () {}); }
-        else vid.pause();
-      });
-    }, { threshold: 0.4 }).observe(vid);
-  }
-
-  /* ---------- Visionneuse ---------- */
-  var viewer = document.getElementById('viewer');
-  var stage = document.getElementById('viewer-stage');
-  var current = 0;
-
-  function visible() { return tiles.filter(function (t) { return !t.hidden; }); }
-
-  function show(i) {
-    var list = visible();
-    current = (i + list.length) % list.length;
-    var t = list[current];
-    stage.innerHTML = '';
-    var el;
-    if (t.dataset.video) {
-      el = document.createElement('video');
-      el.src = t.dataset.video; el.controls = true; el.autoplay = true; el.muted = true; el.loop = true; el.playsInline = true;
-      el.setAttribute('aria-label', t.querySelector('video').getAttribute('aria-label'));
-    } else {
-      var img = t.querySelector('img');
-      el = document.createElement('img');
-      el.src = img.src; el.alt = img.alt;
-    }
-    stage.appendChild(el);
-    var cap = t.querySelector('figcaption').textContent;
-    document.getElementById('viewer-cap').textContent = cap;
-    document.getElementById('viewer-wa').href = 'https://wa.me/32498741063?text=' +
-      encodeURIComponent('Bonjour Metalex, j\'ai vu « ' + cap + ' » sur votre site et je voudrais un devis pour un projet similaire.');
-    document.getElementById('viewer-count').textContent = (current + 1) + ' / ' + list.length;
-  }
-
-  tiles.forEach(function (t) {
-    t.tabIndex = 0;
-    t.setAttribute('role', 'button');
-    t.setAttribute('aria-label', 'Agrandir : ' + t.querySelector('figcaption').textContent);
-    function open() {
-      if (!viewer.showModal) return;
-      show(visible().indexOf(t));
-      viewer.showModal();
-    }
-    t.addEventListener('click', open);
-    t.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
-    });
-  });
-
-  viewer.querySelectorAll('[data-step]').forEach(function (b) {
-    b.addEventListener('click', function (e) { e.stopPropagation(); show(current + Number(b.dataset.step)); });
-  });
-  viewer.querySelector('.viewer__btn--close').addEventListener('click', function () { viewer.close(); });
-  viewer.addEventListener('click', function (e) { if (e.target === viewer || e.target === stage) viewer.close(); });
-  viewer.addEventListener('close', function () { stage.innerHTML = ''; });
-  viewer.addEventListener('keydown', function (e) {
-    if (e.key === 'ArrowRight') show(current + 1);
-    if (e.key === 'ArrowLeft') show(current - 1);
-  });
-  var x0 = null;
-  viewer.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
-  viewer.addEventListener('touchend', function (e) {
-    if (x0 === null) return;
-    var dx = e.changedTouches[0].clientX - x0;
-    if (Math.abs(dx) > 50) show(current + (dx < 0 ? 1 : -1));
-    x0 = null;
-  });
-
-  /* ---------- Avant / après ---------- */
-  var ba = document.getElementById('ba');
-  var baRange = document.getElementById('ba-range');
-  baRange.addEventListener('input', function () { ba.style.setProperty('--pos', baRange.value + '%'); });
-  var picks = Array.prototype.slice.call(document.querySelectorAll('.ba-pick'));
-  picks.forEach(function (pick) {
-    pick.addEventListener('click', function () {
-      picks.forEach(function (p) { var on = p === pick; p.classList.toggle('is-on', on); p.setAttribute('aria-pressed', on); });
-      var before = document.getElementById('ba-before'), after = document.getElementById('ba-after');
-      before.src = pick.dataset.before; before.alt = pick.dataset.beforeAlt;
-      after.src = pick.dataset.after; after.alt = pick.dataset.afterAlt;
-      baRange.value = 50; ba.style.setProperty('--pos', '50%');
-      ba.classList.remove('is-in'); void ba.offsetWidth; ba.classList.add('is-in');
-      var title = pick.querySelector('span').textContent;
-      document.getElementById('ba-text').textContent = pick.dataset.text;
-      document.getElementById('ba-wa').href = 'https://wa.me/32498741063?text=' +
-        encodeURIComponent('Bonjour Metalex, j\'ai vu votre « ' + title + ' » (avant / après) et je voudrais un devis pour un projet similaire : ');
-    });
-  });
-
-  /* ---------- Fil Facebook (chargé seulement après accord) ---------- */
-  var feed = document.getElementById('feed');
-  function loadFeed() {
-    var w = Math.min(500, Math.max(280, Math.round(feed.clientWidth)));
-    var src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(FB_PAGE) +
-      '&tabs=timeline&width=' + w + '&height=640&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false&locale=fr_FR';
-    var frame = document.createElement('iframe');
-    frame.src = src; frame.width = w; frame.height = 640;
-    frame.title = 'Publications Facebook de Metalex Soudure';
-    frame.loading = 'lazy';
-    frame.setAttribute('allow', 'encrypted-media');
-    frame.style.border = '0';
-    var gate = document.getElementById('feed-gate');
-    gate.replaceWith(frame);
-    feed.classList.add('is-loaded');
-  }
-  document.getElementById('feed-load').addEventListener('click', function () {
-    if (document.getElementById('feed-remember').checked) store('metalex-fb', 'ok');
-    loadFeed();
-  });
-  if (store('metalex-fb') === 'ok') loadFeed();
-
-  /* ---------- Formulaire de devis ---------- */
-  document.getElementById('devis').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = e.target;
-    var err = document.getElementById('f-err');
-    if (!f.nom.value.trim() || !f.tel.value.trim() || !f.message.value.trim()) {
-      err.hidden = false;
-      (f.nom.value.trim() ? (f.tel.value.trim() ? f.message : f.tel) : f.nom).focus();
-      return;
-    }
-    err.hidden = true;
-    var body =
-      'Bonjour Metalex, je souhaite un devis.\n\n' +
-      'Nom : ' + f.nom.value + '\n' +
-      'Téléphone : ' + f.tel.value + '\n' +
-      'Type de travaux : ' + f.type.value + '\n' +
-      'Commune : ' + f.commune.value + '\n\n' +
-      f.message.value;
-    var via = e.submitter && e.submitter.value;
-    if (via === 'mail') {
-      window.location.href = 'mailto:metalex@outlook.be?subject=' +
-        encodeURIComponent('Demande de devis – ' + f.type.value) +
-        '&body=' + encodeURIComponent(body);
-    } else {
-      window.open('https://wa.me/32498741063?text=' + encodeURIComponent(body), '_blank', 'noopener');
-    }
-  });
-})();
-</script>
+<script src="script.js"></script>
 </body>
 </html>
